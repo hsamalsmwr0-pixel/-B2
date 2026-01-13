@@ -440,3 +440,4 @@ font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 [⬆ العودة للأعلى](#أكاديمية-محمد-التعليمية---mohamed-educational-academy)
 
 </div>
+تم
