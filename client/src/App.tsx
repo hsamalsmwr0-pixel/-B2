@@ -5,14 +5,24 @@ import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
+import Courses from "./pages/Courses";
+import CourseDetail from "./pages/CourseDetail";
+import LessonView from "./pages/LessonView";
+import QuizView from "./pages/QuizView";
+import StudentDashboard from "./pages/StudentDashboard";
+import AIAssistant from "./pages/AIAssistant";
 
 function Router() {
-  // make sure to consider if you need authentication for certain routes
   return (
     <Switch>
       <Route path={"/"} component={Home} />
+      <Route path="/courses" component={Courses} />
+      <Route path="/courses/:courseSlug/lessons/:lessonSlug" component={LessonView} />
+      <Route path="/quizzes/:id" component={QuizView} />
+      <Route path="/dashboard" component={StudentDashboard} />
+      <Route path="/assistant" component={AIAssistant} />
+      <Route path="/courses/:slug" component={CourseDetail} />
       <Route path={"/404"} component={NotFound} />
-      {/* Final fallback route */}
       <Route component={NotFound} />
     </Switch>
   );
